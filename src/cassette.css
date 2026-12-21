@@ -128,4 +128,4 @@ footer a{color:var(--deck-amber)}
   .skills>div{padding:18px 14px}.skills p{font-size:12px}.contact{width:88%;padding:40px 6%;border-width:7px}.contact h2{font-size:36px}.contact-arrow{width:52px;height:52px;font-size:29px}.contact-links{grid-template-columns:1fr;font-size:10px}.contact .eyebrow{font-size:8px;line-height:1.8}
   .case-study{border-width:5px}.case-inner{padding:18px 5% 35px}.case-role{padding:20px 15px}.case-nav button{padding:5px 10px;font-size:10px}.case-nav .mono{font-size:7px;max-width:120px}
 }
-@media(max-width:380px){.hero-motion-control{bottom:99px}.engine-interaction-hint{bottom:153px}.hero-minimal .engine-stage{bottom:24%}}
+@media(max-width:380px){.hero-minimal .hero-copy{top:10%}.hero-motion-control{bottom:99px}.engine-interaction-hint{bottom:153px}.hero-minimal .engine-stage{bottom:24%}}

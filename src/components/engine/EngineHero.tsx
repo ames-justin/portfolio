@@ -69,6 +69,7 @@ export default function EngineHero() {
     <div className="hero-copy">
       <p className="hero-eyebrow">MECHANICAL ENGINEERING / PORTFOLIO</p>
       <h1 id="hero-heading">Justin Ames</h1>
+      <p className="hero-description">Senior mechanical engineering student at GWU.</p>
       <p className="hero-description">Graduating May 2027. Looking for internships or full-time roles in mechanical design, product development, manufacturing, and more</p>
     </div>
     <div className="engine-stage">
