@@ -36,7 +36,7 @@ h1,h2,h3,h4{letter-spacing:-.035em}
 .hero.hero-minimal:before{content:'';position:absolute;inset:24px 3% 25px;border:12px solid #b5ad97;border-radius:16px;background:radial-gradient(ellipse at 70% 55%,#3d5143 0,transparent 65%),repeating-linear-gradient(0deg,#ffffff03 0 1px,transparent 1px 4px),#202925;box-shadow:0 2px 0 #fff9,0 -2px 0 #77715f,inset 0 0 0 3px #111a16,inset 0 0 65px #070e0b88;pointer-events:none;z-index:-1}
 .hero-minimal .hero-copy{top:20%;left:7%;right:7%}
 .hero-minimal h1{color:var(--deck-amber);font-size:clamp(58px,6.3vw,100px);text-shadow:0 0 22px #ffc15a26;letter-spacing:-.05em}
-.hero-minimal .hero-description{color:var(--deck-copy);font-family:'IBM Plex Mono',monospace;font-size:12px;max-width:400px;line-height:1.9}
+.hero-minimal .hero-description{color:var(--deck-copy);font-family:'IBM Plex Mono',monospace;font-size:16px;max-width:min(440px,44vw);line-height:1.55}
 .hero-minimal .hero-eyebrow{color:#a8c9b2;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;margin-bottom:25px;opacity:var(--copy-opacity,1)}
 .hero-minimal .engine-stage{top:28%;bottom:10%;right:3%}
 .hero-scroll-cue{bottom:58px;color:var(--deck-amber);font-family:'IBM Plex Mono',monospace;font-size:10px}
@@ -118,7 +118,7 @@ footer a{color:var(--deck-amber)}
 @media(max-width:760px){
   .site-header{height:80px;padding:0 5%}.site-header nav{gap:5px;font-size:9px}.site-header nav a{padding:10px 8px}.brand-name{font-size:9px}.brand-name>span{font-size:8px}.brand-icon{width:36px;height:36px}
   .hero.hero-minimal:before{inset:14px 3% 18px;border-width:7px;border-radius:10px}
-  .hero-minimal .hero-copy{top:17%;left:8%;right:8%}.hero-minimal .hero-eyebrow{font-size:8px;margin-bottom:18px;letter-spacing:.04em}.hero-minimal h1{font-size:clamp(42px,10.6vw,76px)}.hero-minimal .hero-description{font-size:10px;max-width:290px}
+  .hero-minimal .hero-copy{top:17%;left:8%;right:8%}.hero-minimal .hero-eyebrow{font-size:8px;margin-bottom:18px;letter-spacing:.04em}.hero-minimal h1{font-size:clamp(42px,10.6vw,76px)}.hero-minimal .hero-description{font-size:14px;max-width:400px}
   .cassette-reels{top:7%;right:8%;gap:20px;padding:5px 10px}.cassette-reels span{width:17px;height:17px;border-width:3px}
   .hero-minimal .engine-stage{top:40%;bottom:15%;left:-3%;right:-3%}.hero-scroll-cue{bottom:43px;left:8%;font-size:9px}.engine-interaction-hint{bottom:93px;font-size:8px}
   .discipline-strip{font-size:7px;letter-spacing:.04em;padding:18px 3%}.discipline-strip i{margin:0 7px}
