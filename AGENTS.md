@@ -27,6 +27,7 @@ These instructions apply to the entire repository. This is a public portfolio: f
 - Publish only the minimum derived copy and optimized assets needed for the requested update. Never expose local paths, credentials, private notes, confidential dimensions, third-party personal information, or unverified contact details.
 - Do not overstate Justin's contribution, ownership, leadership, fabrication, testing, or results. Describe team work as team work and distinguish Justin's work from another member's work and the team's outcome.
 - Label plans, calculations, simulations, prototypes, and physical test results accurately. Preserve uncertainty; do not convert predicted or planned work into completed/validated work.
+- Write portfolio copy in plain, direct language. Describe what the image shows or what the team did. When “planned” or “simulated” already makes the status clear, skip extra disclaimers about what the evidence does or does not establish.
 - Verify dates, quantities, awards, outcomes, status, captions, alt text, image ownership, and attribution against supplied evidence. Do not replace `[ADD VERIFIED DETAIL]` without verified evidence.
 - If evidence is missing or contradictory, use conservative wording and ask only if publication would otherwise be materially misleading.
 

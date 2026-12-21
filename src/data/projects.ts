@@ -24,7 +24,7 @@ export const projects: Project[] = [
       { image: 'rover-top-view', caption: 'Top view of the preliminary rover CAD, showing the rear drivetrain, front steering linkage, battery, and collection arm.', fullWidth: true },
       { image: 'rover-drivetrain', caption: 'The preliminary perpendicular drivetrain transfers power from one geared DC motor to the rear axle through bevel gears.' },
       { image: 'rover-steering', caption: 'Servo-driven front steering linkage designed for roughly 25–30° of wheel angle; physical clearance testing is still planned.' },
-      { image: 'rover-arm-lift', caption: 'Collection-arm CAD illustrating the planned package-lifting motion. The mechanism has not yet been presented as physically tested.' },
+      { image: 'rover-arm-lift', caption: 'Collection-arm CAD illustrating the planned package-lifting motion.' },
       { image: 'rover-stowed', caption: 'Packaging study with the wheels removed and nested beside the rover chassis inside the container.', portrait: true }
     ],
     source: 'Role and preliminary design evidence: Robot_1205_PDR.pptx. Slides 31–42 identify Justin with Mars Rover Design and document the mechanical architecture, trade studies, drivetrain, wheels, steering, collection arm, and storage plan. Justin confirmed that he worked on the rover power trade shown on slide 51. The power budget and remaining electronics work are attributed to the team. CAD screenshots were supplied in the same private project folder.'
