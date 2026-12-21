@@ -111,10 +111,10 @@ export default function App(){
         <div className="about-body">
           <figure><img src={imagePath('food-exhibition')} alt="Justin Ames standing beside his fluid mechanics photography project at the exhibition" loading="lazy" width="800" height="650"/></figure>
           <div className="about-copy">
-            <p>I am Justin, a senior mechanical engineering student at George Washington University.</p>
-            <p>I am eager to grow my engineering knowledge and contribute to real-world projects that make an impact. My interests span manufacturing, mechanics, product design, and energy systems.</p>
-            <p>Aside from my knowledge in mechanical engineering, I am hardworking and a quick learner. Throughout high school and during the summers since graduating from high school, I have worked and volunteered in landscaping, hospitals, kitchens, restaurants, and handcrafted woodworking. No matter what I find myself doing, I excel, proving to be a valuable teammate and employee.</p>
-            <p>In the machine shop, on a team, or solving an everyday problem in my life, I enjoy bringing technical thinking and creativity to the table.</p>
+            <p>I’m Justin, a senior studying mechanical engineering at George Washington University.</p>
+            <p>I’m interested in manufacturing, mechanics, product design, and energy systems. I especially enjoy figuring out how parts fit together, whether I’m working on a rover or fixing my roommate’s kegerator.</p>
+            <p>Since high school, I’ve worked and volunteered in landscaping, hospitals, kitchens, restaurants, and woodworking.</p>
+            <p>At Bluewater Bar and Grill, I started as a dishwasher and worked my way up to coordinating orders with the line cooks.</p>
             <a className="text-link" href={emailHref('about','Portfolio inquiry')}>Let’s connect <span>↗</span></a>
           </div>
         </div>
