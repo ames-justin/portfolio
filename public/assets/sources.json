@@ -7,6 +7,48 @@
     "source": "content/Ongoing Projects/Senior Capstone Design Project/System Requirements Review Presentation.pptx",
     "archive_member": "ppt/media/image1.png"
   },
+  "rover-isometric": {
+    "source": "content/Ongoing Projects/Senior Capstone Design Project/RoverIsometric.png",
+    "size": [
+      1892,
+      1136
+    ]
+  },
+  "rover-top-view": {
+    "source": "content/Ongoing Projects/Senior Capstone Design Project/RoverTopView.png",
+    "size": [
+      1800,
+      902
+    ]
+  },
+  "rover-drivetrain": {
+    "source": "content/Ongoing Projects/Senior Capstone Design Project/RoverDriveTrain.png",
+    "size": [
+      1600,
+      1131
+    ]
+  },
+  "rover-steering": {
+    "source": "content/Ongoing Projects/Senior Capstone Design Project/SteeringMechanism-Isometric.png",
+    "size": [
+      1452,
+      1124
+    ]
+  },
+  "rover-arm-lift": {
+    "source": "content/Ongoing Projects/Senior Capstone Design Project/RoverArmLiftingPackage.png",
+    "size": [
+      1548,
+      1182
+    ]
+  },
+  "rover-stowed": {
+    "source": "content/Ongoing Projects/Senior Capstone Design Project/RoverDissasembledInContainer2.png",
+    "size": [
+      736,
+      1210
+    ]
+  },
   "rover-options": {
     "source": "content/Ongoing Projects/Senior Capstone Design Project/System Requirements Review Presentation.pptx",
     "archive_member": "ppt/media/image11.png"

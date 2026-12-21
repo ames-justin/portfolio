@@ -10,19 +10,24 @@ export type Project = {
 }
 export const projects: Project[] = [
   {
-    id: 'mars-rover', inquiryTag: 'capstone', inquirySubject: 'Capstone project inquiry', stage: 'early', title: 'Mars Rover Challenge', category: 'Senior capstone design', status: 'Ongoing · early design · 2026–27',
-    description: 'Our four-person team is developing a rocket, payload container, and rover for the GW Rocket team’s entry in the Battle of the Rockets Mars Rover Challenge. The project is in progress, with updates on the way.',
-    cardImage: { src: '/assets/rover-card-cover.png', alt: 'Illustration of a rocket, rover, astronaut, and satellite on Mars.' },
-    image: 'rover-mission', caption: 'Planned mission sequence from our team’s concept-of-operations (CONOPS) graphic, presented at the System Requirements Review.',
-    role: 'As Rover Design Lead, I will lead the rover’s mechanical design and fabrication, including the fixturing that secures it inside the payload container. I will also support rover control-system design and work with the structure, electronics, and flight leads to integrate the rover with the rest of the system.',
-    tools: ['Mechanical design', 'Prototyping & fabrication', 'System integration', 'Testing & iteration'],
-    problem: 'Design a rover that can fit inside a rocket payload container, withstand flight and recovery, and then operate on the ground. After recovery and inspection, the rover will be placed in an arena, where our team must remotely retrieve an instrument package without directly viewing the field.',
-    constraints: '',
-    approach: '',
-    results: 'We are defining requirements and developing the initial design. This page will grow with the project as we build prototypes, test the rover, and refine the system. Design updates and test results are on the way.',
-    lessons: 'I expect to gain experience taking a mechanical design from requirements through fabrication and testing. I also want to strengthen my ability to make design tradeoffs, coordinate interfaces with other subsystems, and use test results to improve a working prototype.',
-    gallery: [],
-    source: 'Project scope and assigned responsibilities: Capstone Team Charter and System Requirements Review, October 5, 2026. Card cover: supplied CoverPicture.png. Project detail image: the team’s CONOPS graphic from that review. Learning goals describe what I hope to gain as the project develops.'
+    id: 'mars-rover', inquiryTag: 'capstone', inquirySubject: 'Capstone project inquiry', title: 'Mars Rover Challenge', category: 'Senior capstone design', status: 'Ongoing · preliminary design · 2026–27',
+    description: 'Our four-person capstone team has moved from requirements into preliminary design for a rocket, telemetry container, and rover for the GW Rocket team’s entry in the Battle of the Rockets Mars Rover Challenge.',
+    image: 'rover-isometric', caption: 'Preliminary CAD of the team’s rover concept with rear-wheel drive, front-wheel steering, and a servo-actuated collection arm.',
+    role: 'As Rover Design Lead, I led the mechanical design presented at the Preliminary Design Review, including the rover architecture, packaging, drivetrain, steering linkage, wheels, and collection arm. I also worked on the rover power trade and coordinate the rover’s mechanical interfaces with the container and team electronics.',
+    tools: ['CAD', 'Mechanical design', 'Design trade studies', 'Power budgeting', 'System integration'],
+    problem: 'Design a rover that can pack inside a rocket payload container, withstand flight and recovery, and then operate on uneven terrain. After recovery and inspection, the team must assemble and remotely operate the rover to retrieve and carry an instrument package without directly viewing the field.',
+    constraints: 'The rover must fit inside the telemetry container with its wheels removed, be assembled with basic hand tools within the competition time limit, share the payload mass allowance, provide remote video, and maneuver precisely enough to collect the instrument package.',
+    approach: 'I compared a tracked skid-steer concept with a compact wheeled layout. The team selected rear-wheel drive and servo-controlled front steering for lower motor count, more precise control, easier sourcing, and simpler flight packaging. The preliminary CAD uses a perpendicular geared drivetrain, removable wheels that nest for storage, a retractable collection arm, and bolted interfaces to the container.',
+    results: 'The Preliminary Design Review established the rover’s mechanical architecture, packaging plan, component selections, battery trade, and analytical power budget. The CAD and calculations remain preliminary: fabrication, assembly trials, steering checks, terrain tests, and package-retrieval tests are planned and have not been presented here as completed results.',
+    lessons: 'The preliminary design made the interaction between packaging and mobility especially clear. The five-minute assembly requirement and the container envelope shaped the wheel, steering, and arm layouts as much as driving performance did.',
+    gallery: [
+      { image: 'rover-top-view', caption: 'Top view of the preliminary rover CAD, showing the rear drivetrain, front steering linkage, battery, and collection arm.', fullWidth: true },
+      { image: 'rover-drivetrain', caption: 'The preliminary perpendicular drivetrain transfers power from one geared DC motor to the rear axle through bevel gears.' },
+      { image: 'rover-steering', caption: 'Servo-driven front steering linkage designed for roughly 25–30° of wheel angle; physical clearance testing is still planned.' },
+      { image: 'rover-arm-lift', caption: 'Collection-arm CAD illustrating the planned package-lifting motion. The mechanism has not yet been presented as physically tested.' },
+      { image: 'rover-stowed', caption: 'Packaging study with the wheels removed and nested beside the rover chassis inside the container.', portrait: true }
+    ],
+    source: 'Role and preliminary design evidence: Robot_1205_PDR.pptx. Slides 31–42 identify Justin with Mars Rover Design and document the mechanical architecture, trade studies, drivetrain, wheels, steering, collection arm, and storage plan. Justin confirmed that he worked on the rover power trade shown on slide 51. The power budget and remaining electronics work are attributed to the team. CAD screenshots were supplied in the same private project folder.'
 
   },
   {
