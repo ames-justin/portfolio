@@ -29,7 +29,7 @@ def role(title,date):
 
 section('EDUCATION')
 role('The George Washington University - Washington, DC','Expected May 2027')
-paragraph('Bachelor of Science in Mechanical Engineering')
+paragraph('Bachelor of Science in Mechanical Engineering  |  GPA: 3.53')
 role('Barrington High School - Barrington, RI','June 2023')
 paragraph('Pre-Engineering Career and Technical Education Pathway')
 section('TECHNICAL SKILLS')
