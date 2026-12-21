@@ -24,7 +24,7 @@ export default defineConfig(({ mode }) => {
         const imageUrl = new URL('social-preview.jpg', siteUrl).href
         const escapeAttribute = (value: string) => value.replaceAll('&', '&amp;').replaceAll('"', '&quot;')
         return {
-          html: html.replaceAll('content="/social-preview.jpg"', `content="${escapeAttribute(imageUrl)}"`),
+          html: html.replaceAll(`content="${base}social-preview.jpg"`, `content="${escapeAttribute(imageUrl)}"`),
           tags: [
             { tag: 'link', attrs: { rel: 'canonical', href: siteUrl.href }, injectTo: 'head' },
             { tag: 'meta', attrs: { property: 'og:url', content: siteUrl.href }, injectTo: 'head' },
